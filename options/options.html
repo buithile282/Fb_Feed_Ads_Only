@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Ads-only Facebook feed options</title>
+    <link href="options.css" rel="stylesheet">
+    <script src="options.js" type="module"></script>
+    <!-- <script src="contact.js" type="module"></script> -->
+</head>
+
+<body>
+    <div class="login">
+        <div id="loginDiv">
+            <button id="loginBtn" title="Retrieve ID associated with the logged in user's email">Log in</button>
+            <div id="failedLoginMsg">Please sign in to Chrome first</div>
+        </div>
+        <div id="loggedinDiv">
+            <div id="loginMsgEmail">email</div>
+            <div id="loginMsgSince">since</div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="content">
+            <div id="controlsDiv">
+                <table>
+                    <!-- <tr>
+                        <td>Organic content (non-ads)</td>
+                        <td id="actionDiv" class="left">
+                            <label><input type="radio" name="action" value="highlight" checked="">highlight</label>
+                            <label><input type="radio" name="action" value="hide">hide</label>
+                        </td>
+                    </tr> -->
+
+                    <tr>
+                        <td>
+                            Activate the extension
+                        </td>
+                        <td class="mode left">
+
+                            <label title="The extension is off until it is turned on by clicking its icon"><input
+                                    type="radio" id="defautRadio" name="mode" value="default">upon clicking the
+                                icon</label>
+                            <label
+                                title="The extension will be on each time you visit Facebook, you can turn it off by clicking its icon"><input
+                                    id="permanentRadio" type="radio" name="mode" value="permanent">automatically</label>
+                        </td>
+                    </tr>
+                    <!-- <tr>
+                        <td>
+                            Ads
+                        </td>
+                        <td class="mode left">
+                            <label title="Copy ads to a new tab"><input type="radio" name="copyAds" value="true"
+                                    checked>copy to a new tab</label>
+                            <label title="Do not open a new tab"><input type="radio" name="copyAds"  value="false">do not
+                                collect in a new tab</label>
+                        </td>
+                    </tr> -->
+                    <!-- <tr>
+                        <td>
+                            Videos in copied ads
+                        </td>
+                        <td class="mode left">
+
+                            <label title="Skip video posters"><input type="radio" name="videos" value="true"
+                                    checked>replace video posters with videos</label>
+                            <label title="Leave video posters, do not restore video URLs"><input type="radio"
+                                    name="videos"   value="false">preserve video posters</label>
+                        </td>
+                    </tr> -->
+
+                </table>
+                <div class="controls">
+                    <button id="saveBtn">Save</button>
+                </div>
+            </div>
+
+            <div class="contact">
+                <a href="https://chromewebstore.google.com/detail/EXTENSION_ID/support">Suggest a feature</a>
+                or
+                <a href="https://chromewebstore.google.com/detail/highlight-multiple-keywor/EXTENSION_ID">Rate the
+                    extension</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

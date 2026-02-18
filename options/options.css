@@ -1,0 +1,178 @@
+:root {
+    --borderColor: rgb(118, 118, 118);
+    --linkColor: mediumblue;
+}
+*{
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    width: 100%;
+    height: 100%;
+}
+
+.content {
+    display: inline-block;
+    text-align: left;
+}
+
+.container {
+
+    width: 100%;
+    min-height: 100%;
+
+    align-content: center;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    font-size: 1em;
+}
+
+input[type="text"],
+textarea,button {
+    font-size: 1rem;
+}
+
+input[type="text"][name="selector"] {
+    width: 20em;
+}
+
+input[type="text"][name="url"] {
+    width: 20em;
+}
+
+textarea[name="keywords"] {
+    width: 15em;
+}
+
+textarea {
+    font-size: 1rem;
+}
+
+tr {
+    vertical-align: top;
+}
+
+tbody>tr:only-child button {
+    visibility: hidden;
+}
+
+.controls {
+    text-align: center;
+    padding: 0.5em;
+}
+
+button[name="remove"] {
+    font-weight: bold;
+    font-size: 1em;
+}
+
+div#statusDiv {
+    display: inline-block;
+    margin-left: 1em;
+
+}
+
+input[type="text"][name="postSelector"] {
+    width: 11vw;
+}
+
+th:hover {
+    cursor: help;
+}
+
+ label {
+    display: block;
+}
+ 
+
+th,
+td {
+ 
+vertical-align: middle;
+ 
+padding: 0.3em;
+}
+
+td:first-child{
+    text-align:right;
+    
+}
+.visible {
+    display: initial;
+}
+
+input[type="radio"] {
+    vertical-align: text-bottom;
+}
+
+.contact {
+    margin-top: 3em;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.contact a {
+    text-decoration: none;
+    color:var(--linkColor);;
+}
+
+input[type="radio"] {
+    margin: 0;
+    vertical-align: baseline;
+    width: 1em;
+    height: 1em;
+    margin-right: 0.25em;
+}
+
+.inlineBlocksInside>div {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.inlineBlocksInside {
+    margin: 1em 0;
+    text-align: center;
+}
+
+div#controlsDiv {
+    padding: 1em;
+}
+.left{
+    text-align: left;
+}
+ 
+
+#failedLoginMsg {
+    display: none;
+    color: red;
+}
+
+.login {
+    position: fixed;
+    top: 0;
+    right: 0;
+    text-align: right;
+    margin-right: 0.5em;
+    margin-top: 0.5em;
+}
+
+button#loginBtn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    /* color: var(--linkColor); */
+    margin: 0;
+    padding: 0;
+    color: transparent;
+}
+
+div#loggedinDiv {
+    display:none;
+    color: forestgreen;
+}

@@ -1,0 +1,28 @@
+{
+   "action": {
+   },
+   "background": {
+      "service_worker": "sw/sw.js",
+      "type": "module"
+   },
+   "description": "See only sponsored ads in Facebook feed. Filter out posts, videos, any organic content. Collect and save ads and links to the source",
+   "host_permissions": [ "https://www.facebook.com/*" ],
+   "icons": {
+      "128": "images/off.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAw7ONUPBm0xgLRFos0PdzjfSR2aDH5mGZqRixssihiB92zdL9h0HVvH+TLFssdzTN4TBc4C8JcB8Sk4eQ8ZxV/oPFLhPE2V5XWyKrHSgKDY97VS7ABjs6rGAkh4ufwqMyd1sJvNq9A23AF+MQ0w1UvuNgfljZMViy8hSCVkzpSGe+WpXbpe8tmGFK1L+GgKrqRnw8Dk5YSmiY8niTAhDpheBmgHhi6DYES5ZP4NsWv78GrAad/QJsVfcaINM2z1vOWbYN+9vKW3Nbml3l6JowYIR5vBaXwsavvr2lW/9/J5CGrkNWhEmlB6IC5lCQK558JBmNU9ecqYQEkOWoRoHfIwIDAQAB",
+   "manifest_version": 3,
+   "name": "Ads-only Facebook feed",
+   "optional_permissions": [ "identity", "identity.email" ],
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options/options.html"
+   },
+   "permissions": [ "scripting", "activeTab", "storage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "0.0.28",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "content/*", "shared/*", "tab/*", "sw/*" ]
+   } ]
+}

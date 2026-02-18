@@ -1,0 +1,219 @@
+:root {
+    --extActorWidth: 30%;
+}
+
+a.linkToFacebook {
+    display: block;
+    background-color: lightgreen;
+    font-size: 1.25em;
+    text-align: center;
+    color: mediumblue;
+    text-decoration: none;
+
+    & span {
+        color: white;
+        margin-left: 1em;
+    }
+}
+
+.extControls {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 10;
+    font-weight: normal;
+    color: darkslategray;
+    font-size: 0.9rem;
+    height: 100vh;
+    overflow-y: auto;
+    width: var(--extActorWidth);
+    padding-left: 0.5em;
+    box-sizing: border-box;
+    visibility: hidden;
+}
+
+.extControls.loadedScript {
+
+    visibility: visible;
+}
+
+.extControls select {
+    font-size: inherit;
+    color: inherit;
+}
+
+.extControls:has(#actorsDiv:empty) #actorsAllChkbx {
+    display: none;
+}
+
+.extControls>div {
+    margin: 0.5em 0;
+}
+
+.extControls input {
+    margin: 0px 0.3em 0px 0px;
+    vertical-align: middle;
+    font-size: inherit;
+}
+
+.extControls label {
+    font-weight: normal;
+    color: inherit;
+    font-size: inherit;
+    overflow-x: clip;
+    white-space: nowrap;
+}
+
+.extControls p {
+    font-weight: bold;
+    margin: 0px;
+}
+
+#actorsDiv>* {
+    display: block;
+}
+
+.adContainer {
+    margin-left: var(--extActorWidth);
+
+}
+
+.adContainer2 {
+    width: 500px;
+    margin-left: 3%;
+    padding-top: 1em;
+}
+
+.contact {
+  position: fixed;
+    right: 1em;
+    top : 49vh;
+    /* background-color: aqua; */
+    text-align: center;
+       font-size: 0.9rem;
+ 
+    margin-left: 1em;
+}
+
+
+.extControls div.actorsAll {
+    margin-bottom: 0px;
+}
+
+div#sourceDiv {
+    margin-top: 0.5em;
+
+    &>* {
+        vertical-align: middle;
+        margin: 0.2em 0;
+    }
+}
+
+#actorsDiv {
+    margin-top: 0;
+}
+
+div#rootDiv {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: white;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+}
+
+.content {
+    display: inline-block;
+    max-width: 70%;
+    font-size: 1.5em;
+}
+
+.content a {
+    color: mediumblue;
+    text-decoration: none;
+}
+
+div#rootDiv:only-child {
+    display: flex;
+}
+
+.extControls button {
+    margin-left: 0.25em;
+    font-size: inherit;
+    color: inherit;
+}
+
+img.myPoster {
+    display: none;
+}
+
+video {
+    object-fit: inherit;
+}
+
+@media print {
+
+    img.myPoster {
+        display: block;
+    }
+
+    img+video {
+        display: none !important;
+    }
+
+    a.linkToFacebook {
+        background-color: transparent !important;
+        margin-bottom: 0.25em;
+        break-before: page;
+    }
+
+    .extControls,.contact {
+        display: none;
+    }
+
+    a.linkToFacebook span {
+        color: inherit;
+
+    }
+
+    .adContainer {
+        margin-left: 0;
+    }
+
+    .adContainer2 {
+        margin-left: 0;
+        padding-top: 0;
+        width: auto;
+        /* display: flex; */
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        text-align: center;
+    }
+
+    .adContainer2>div {
+        display: inline-block;
+        width: 500px;
+        /* break-after: page; */
+    }
+
+    @page {
+        size: a4 portrait;
+        page-orientation: upright;
+        counter-increment: pageNumber;
+        margin: 1cm 0 1cm 0;
+
+        @bottom-center {
+            content: "Page " counter(pageNumber);
+            font-family: sans-serif, Arial, system-ui;
+            font-size: 0.8em;
+        }
+    }
+
+}

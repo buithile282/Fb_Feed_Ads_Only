@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="spinner/spinner.css">
+    <script type="module" src="main.js"></script>
+    <style id="actorsStyle"></style>
+</head>
+
+<body>
+    <div id='mainDiv' class="extControls loadedScript">
+        <script>mainDiv.classList.remove('loadedScript');</script>
+        <div id="sourceDiv">
+            <label>Collected now <input type="radio" name="source" value="fresh" checked></label>
+            <label>ever <input type="radio" name="source" value="all"></label>
+           
+            <label> <select id="sortSelect" >
+                <option value="lastViewedAsc">Last collected last</option>
+                <option value="lastViewedDesc">Last collected first</option>
+              
+                <option value="publishedAsc">Last published last</option>
+                <option value="publishedDesc">Last published first</option>
+              </select></label> 
+              <button id='downloadBtn' type="button">Download</button>
+        </div>
+        <!-- <div class="debug">
+            <button id='initBtn' type="button">Init</button>
+        </div> -->
+        <div class="actorsAll">
+            <label><input id="actorsAllChkbx" type="checkbox" checked></label>
+        </div>
+        <div id="actorsDiv"></div>
+    </div>
+
+    <div class="adContainer">
+        <div class="adContainer2" id="adContainer2"></div>
+         <div class="contact" >
+            <div><a href="https://chromewebstore.google.com/detail/pbnanifadfaiilcflpadgfbodamidpld/support"  target="_blank">Suggest a feature</a></div>
+                <div>or</div>
+                <div><a href="https://chromewebstore.google.com/detail/highlight-multiple-keywor/pbnanifadfaiilcflpadgfbodamidpld" target="_blank">Rate the extension</a></div>
+         </div>
+    </div>
+    <div id="spinnerDiv">
+        <div class="loader">
+            <div class="inner one"></div>
+            <div class="inner two"></div>
+            <div class="inner three"></div>
+        </div>
+    </div>
+    <div id="rootDiv">
+        <div class='content'>
+            <p>Found this web tool helpful?</p>
+            <p>Please support its maintenance and continued improvement with a symbolic one-time contribution.</p>
+            <p><a id="stripeA"
+                    href="https://buy.stripe.com/test_00gbM5fjQ1FxeKAfYY?client_reference_id=hnhhnnmmcllpalapjcplllbinhlkblcj">
+                    Contribute $6 to keep this tool running smoothly</a></p>
+                    <!-- <p>You will not see this message again.</p> -->
+            
+        </div>
+    </div>
+</body>
+
+</html>
